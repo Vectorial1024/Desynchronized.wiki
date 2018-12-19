@@ -10,10 +10,12 @@ Since v1.2.0. Generic thought given to everyone in the same Map as the kidnap oc
 
 ## My Friend Was Kidnapped
 Since v1.2.1. Given to other Colonists who has >= 20 relations to the victim. Actual mood offset depends on the following formula:
+
 `actualMoodOffset = baseMoodOffset * ((17/1600) * (opinion - 20) + 0.15), where baseMoodOffset = -5`
 
 ## My Rival Was Kidnapped
 Since v1.2.1. Similar to the above "My Friend Was Kidnapped" Thought, but this one is given to those who has <=-20 relations to the victim. The formula:
+
 `actualMoodOffset = baseMoodOffset * ((-17/1600) * (opinion + 20) + 0.15), where baseMoodOffset = 5`
 
 ## My Son/Daughter Was Kidnapped
