@@ -30,3 +30,9 @@ The base game already has Colonist Banished, Colonist Banished to Die, Prisoner 
 Since v1.2.1. Whenever a Prisoner is Banished, all Colonists who are in the same map as the Prisoner will get this thought.
 
 _Why the heck is this not even in the base game I swear to God_
+
+## My Friend Was Banished
+???
+
+## My Rival Was Banished
+???
