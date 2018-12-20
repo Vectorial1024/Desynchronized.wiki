@@ -30,10 +30,12 @@ The base game already has Colonist Banished, Colonist Banished to Die, Prisoner 
 Since v1.2.1. Whenever a Prisoner is Banished (why would you want to do that anyways), all Colonists who are in the same map as the Prisoner will get this thought.
 
 * Psychopaths will get a Psychopath variant, which still gives -3 mood offset; the flavour texts are different, though.
-* Bloodlust Pawns will get a Bloodlust variant, which gives 0 mood offset; the flavour text is also different.
-* Bloodlust variants are given a higher priority than the Psychopath variant.
+* Bloodlust Pawns will get a Bloodlust variant, which gives +1 mood offset; the flavour text is also different.
+* The Bloodlust variant has a higher priority over the Psychopath variant.
 
 _Why the heck is this not even in the base game I swear to God_
+
+(The Bloodlust +1 offset is due to technical limitations; I can't seem to make it show up with 0 offset)
 
 ## My Friend Was Banished
 ???
