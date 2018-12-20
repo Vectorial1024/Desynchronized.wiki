@@ -27,7 +27,7 @@ These Thoughts are given whenever a Pawn is banished, be it a Colonist, a Prison
 The base game already has Colonist Banished, Colonist Banished to Die, Prisoner Banished to Die, and Bonded Animal Banished under this category.
 
 ## Prisoner Banished (-1)
-Since v1.2.1. Whenever a Prisoner is Banished, all Colonists who are in the same map as the Prisoner will get this thought.
+**Not available.** Whenever a Prisoner is Banished, all Colonists who are in the same map as the Prisoner will get this thought.
 
 _Why the heck is this not even in the base game I swear to God_
 
