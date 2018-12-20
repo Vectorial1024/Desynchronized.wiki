@@ -26,8 +26,12 @@ These Thoughts are given whenever a Pawn is banished, be it a Colonist, a Prison
 
 The base game already has Colonist Banished, Colonist Banished to Die, Prisoner Banished to Die, and Bonded Animal Banished under this category.
 
-## Prisoner Banished (-1)
-Since v1.2.1. Whenever a Prisoner is Banished, all Colonists who are in the same map as the Prisoner will get this thought.
+## Prisoner Released Dangerously (-3)
+Since v1.2.1. Whenever a Prisoner is Banished (why would you want to do that anyways), all Colonists who are in the same map as the Prisoner will get this thought.
+
+* Psychopaths will get a Psychopath variant, which still gives -3 mood offset; the flavour texts are different, though.
+* Bloodlust Pawns will get a Bloodlust variant, which gives 0 mood offset; the flavour text is also different.
+* Bloodlust variants are given a higher priority than the Psychopath variant.
 
 _Why the heck is this not even in the base game I swear to God_
 
