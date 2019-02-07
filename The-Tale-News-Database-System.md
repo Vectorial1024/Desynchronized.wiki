@@ -32,3 +32,14 @@ News spreading in Desynchronized is based on the following scenario of rolling d
 First define `P` as the process of rolling `n` fair dices. `P` is successful whenever any one of the `n` dices has the number `1` facing upwards; in any other cases, `P` fails. The probability of `P` succeeding can then be represented as a function of its base success chance (which is around `16.6667%`) and `n`.
 
 In our case, `P` is the occurrence of spreading news. The probability of `P` succeeding (i.e., news being spread) is a function of NST (which depends on the socially-capable pawn) and `n`.
+
+It should be made clear that, for small `n`, the probability of spreading news can be estimated by the simple formula `NST * n`; this formula will give an over-estimate, though.
+
+TN is currently spread in two ways:
+
+### Social Interaction: Chit-Chat
+* `RANDOM` mode
+* Probability formula: `n = 1`
+### Social Interaction: Deep Talk
+* `DISTINCT` mode
+* Probability formula: `n = 3`
